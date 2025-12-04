@@ -1,0 +1,62 @@
+* {
+  font-family: "Samsung Sharp Sans Bold", sans-serif;
+  font-family: "Samsung Sharp Sans Regular", sans-serif;
+}
+body {
+  background-color: black;
+}
+
+.main-heading {
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgb(31, 24, 154) 0%,
+    rgb(164, 80, 164) 35%,
+    rgb(33, 87, 134) 63%,
+    rgba(4, 121, 195, 1) 71%,
+    rgb(139, 18, 147) 100%
+  );
+  font-size: 40px;
+
+  text-align: center;
+  border-radius: 10px;
+  height: 50px;
+}
+h2 {
+  background: #2a7b9b;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(47, 168, 114, 1) 40%,
+    rgba(87, 199, 133, 1) 50%,
+    rgba(108, 202, 126, 1) 57%,
+    rgba(237, 221, 83, 1) 100%
+  );
+  height: 30px;
+  border-radius: 15px;
+  border-left: 10px solid rgb(255, 80, 138);
+}
+.song {
+  color: rgb(255, 0, 17);
+}
+audio {
+  width: 100%;
+  box-shadow: 10px -10px 25px aqua;
+  border-radius: 25px;
+}
+del {
+  background-color: rgb(255, 0, 195);
+}
+u {
+  color: rgb(30, 51, 210);
+  text-decoration: none;
+}
+mark {
+  background-color: hotpink;
+  border-radius: 5px;
+}
+video,
+img {
+  box-shadow: 10px 10px 30px rgb(39, 66, 110);
+  border-radius: 10px;
+}
